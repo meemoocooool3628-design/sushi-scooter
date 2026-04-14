@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sauces | scooter</title>
+    <link rel="stylesheet" href="style.css">
+
+     <link rel="icon" type="image/png" sizes="32x32" href="assets/Sushi delivery on the move.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/Sushi delivery on the move.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/Sushi delivery on the move.png">
+</head>
+<body>
+
+    <!-- navbar -->
+<nav>
+<a href="index.html"><img src="assets/Sushi delivery on the move.png" alt=""></a>
+<ul>
+    <a href="index.html">HOME</a>
+    <a href="index.html#menu">MENU</a>
+    <a href="index.html#specialist">specialist</a>
+    <a href="index.html#about">ABOUT US</a>
+
+</ul>
+
+
+</nav>
+
+  <!-- CART BUTTON -->
+<div class="cart-icon" onclick="toggleCart()">
+  🛒 <span id="cart-count">0</span>
+</div>
+
+<!-- CART POPUP -->
+<div class="cart-popup" id="cartPopup">
+
+  <div class="cart-header">
+    <h2>Your Order</h2>
+    <span onclick="toggleCart()">✖</span>
+  </div>
+
+  <div id="cart-items"></div>
+
+  <div class="customer-form">
+  <input type="text" id="custName" placeholder="Your Name">
+  <input type="text" id="custPhone" placeholder="Phone Number">
+  <input type="text" id="custAddress" placeholder="Address">
+</div>
+
+  <div class="cart-footer">
+    <button onclick="sendToWhatsApp()">Order Now</button>
+  </div>
+
+</div>
+
+
+
+    <section id="saucesMenu">
+
+    </section>
+
+    <!-- Quantity Popup -->
+<div class="qty-popup" id="qtyPopup">
+  <div class="qty-box">
+    <h3>Select Quantity</h3>
+    <input type="number" id="qtyInput" value="1" min="1">
+    <div class="qty-actions">
+      <button onclick="closeQuantityPopup()">Cancel</button>
+      <button id="confirmAdd">Add</button>
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div id="toast"></div>
+
+
+
+    
+    <script src="main.js"></script>
+</body>
+</html>
